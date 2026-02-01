@@ -1,0 +1,31 @@
+
+
+
+****************BANK MANAGEMENT SYSTEM PROJECT********************
+
+*DEVELOPED BY: - Kalid Mohammed Yemer
+
+
+
+
+
+
+**How to run the application**:
+
+
+  -Step 1: First extract the given Zip file.
+
+  -Step 2: create a local server using XAMP or {In the Xamp control panel click on start on the Apache and MySQL}.
+
+  -Step 3: go to any browser and write {127.0.0.1/phpmyadmin}.
+
+  -Step 4: then go to NEW and create a new database with the name {bank}.
+
+  -Step 5: then import the database file from the folder.
+
+  -Step 6: After successfully importing the database file go to netbeans and import the whole zip file.
+
+  -Step 7: finally run the project and control the requests in the phpmyadmin database.
+           
+
+ ************************THANK YOU*******************************************
